@@ -8,11 +8,11 @@ cask "pi-desktop" do
   homepage "https://github.com/dct74/pi-desktop"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Pi Desktop.app"
 
-  postflight do
+  postflight_steps do
     # The build is not notarized, so Gatekeeper refuses to launch it until the
     # quarantine attribute is cleared.
     system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Pi Desktop.app"]
