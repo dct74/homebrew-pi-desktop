@@ -15,7 +15,7 @@ cask "pi-desktop" do
   postflight_steps do
     # The build is not notarized, so Gatekeeper refuses to launch it until the
     # quarantine attribute is cleared.
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Pi Desktop.app"]
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Pi Desktop.app"]
   end
 
   caveats <<~EOS
