@@ -1,6 +1,6 @@
 cask "pi-desk" do
-  version "0.6.8"
-  sha256 "1112a5d40c88608d18ec5541e541323d0f30910131d61a4685cabcf92f4699fa"
+  version "0.6.9"
+  sha256 "e89ded26d4f8048f04558b49a34fca50cc258810b0a8da7f23de7787b4aef779"
 
   url "https://github.com/dct74/pi-desktop-swift/releases/download/v#{version}/Pi.Desk_#{version}_aarch64.dmg"
   name "Pi Desk"
